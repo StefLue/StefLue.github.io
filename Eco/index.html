@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gebäudereinigung & Baureinigung in Darmstadt | ECO Gebäude-Service GmbH</title>
+<meta name="description" content="ECO Gebäude-Service GmbH aus Darmstadt: Baureinigung, Gebäudereinigung, Unterhalts- und Grundreinigung. Über 25 Jahre Erfahrung, 150+ Projekte. Jetzt Angebot anfordern.">
+<link rel="canonical" href="https://www.gebaudeservice-eco.de/">
+<meta property="og:title" content="ECO Gebäude-Service GmbH – Reinigung in Darmstadt">
+<meta property="og:description" content="Baureinigung, Gebäudereinigung, Unterhalts- und Grundreinigung. Über 25 Jahre Erfahrung.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b2a1f">
+
+<!-- Local SEO: structured data for Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "ECO Gebäude-Service GmbH",
+  "url": "https://www.gebaudeservice-eco.de/",
+  "telephone": "+49 6151 8003195",
+  "email": "info@ecoservice-gmbh.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Otto-Hesse-Str. 19/T8",
+    "postalCode": "64293",
+    "addressLocality": "Darmstadt",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE"
+  },
+  "areaServed": "Darmstadt",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Baureinigung"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gebäudereinigung"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Unterhaltsreinigung"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Grundreinigung"}}
+  ]
+}
+</script>
+
+<style>
+/* System fonts only: no Google Fonts request, so nothing to declare under GDPR */
+:root{
+  --ink:#0b2a1f;
+  --ink-2:#123d2e;
+  --green:#1f9d63;
+  --lime:#b6f36b;
+  --mint:#e9f7ef;
+  --paper:#f7faf8;
+  --text:#1b2620;
+  --muted:#5b6b62;
+  --line:#dfe8e2;
+  --radius:20px;
+  --shadow:0 20px 50px -20px rgba(11,42,31,.25);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color:var(--text);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;color:var(--ink)}
+h2{font-size:clamp(2rem,4vw,3rem);margin:14px 0 16px}
+.lead{font-size:1.125rem;color:var(--muted);max-width:620px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--lime);color:var(--ink);box-shadow:0 10px 30px -10px rgba(182,243,107,.7)}
+.btn-primary:hover{box-shadow:0 16px 40px -10px rgba(182,243,107,.9)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.2)}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+header.scrolled{background:rgba(11,42,31,.85);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.logo-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--lime),var(--green));display:grid;place-items:center}
+.logo-mark svg{width:22px;height:22px;color:var(--ink)}
+.logo small{display:block;font-weight:500;font-size:.72rem;opacity:.65;letter-spacing:.04em}
+.nav-links{display:flex;align-items:center;gap:32px;color:rgba(255,255,255,.8);font-weight:500;font-size:.95rem}
+.nav-links a:hover{color:#fff}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.nav-phone{color:#fff;font-weight:700;display:flex;align-items:center;gap:8px;font-size:.95rem}
+.nav-phone svg{width:16px;height:16px;color:var(--lime)}
+.nav .btn{padding:11px 20px;font-size:.92rem}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer}
+
+/* Hero */
+.hero{position:relative;background:var(--ink);color:#fff;padding:170px 0 120px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-250px;top:-300px;background:radial-gradient(circle,rgba(31,157,99,.55),transparent 60%);z-index:-1;animation:float 14s ease-in-out infinite}
+.hero::after{content:"";position:absolute;width:600px;height:600px;left:-200px;bottom:-300px;background:radial-gradient(circle,rgba(182,243,107,.18),transparent 60%);z-index:-1;animation:float 18s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(-40px,40px) scale(1.05)}}
+.grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 30%,#000 20%,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:.88rem;color:rgba(255,255,255,.85)}
+.badge b{background:var(--lime);color:var(--ink);padding:3px 10px;border-radius:999px;font-size:.78rem}
+.hero h1{color:#fff;font-size:clamp(2.6rem,6vw,4.6rem);margin:24px 0 22px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--lime),#6ee7a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:1.2rem;color:rgba(255,255,255,.72);max-width:540px;margin-bottom:36px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-checks{display:flex;flex-wrap:wrap;gap:22px;margin-top:40px;color:rgba(255,255,255,.7);font-size:.93rem}
+.hero-checks span{display:flex;align-items:center;gap:8px}
+.hero-checks svg{width:18px;height:18px;color:var(--lime)}
+
+/* Hero visual */
+.hero-visual{position:relative;height:460px}
+.glass{position:absolute;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px);border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.card-main{inset:30px 40px 60px 0;padding:30px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.card-main .building{position:absolute;right:-10px;bottom:-10px;width:78%;opacity:.95}
+.card-main h4{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.6);font-weight:600}
+.card-main .big{font-size:3.2rem;font-weight:800;color:#fff;line-height:1}
+.card-main .big span{color:var(--lime)}
+.card-float{padding:16px 20px;display:flex;align-items:center;gap:14px;animation:bob 6s ease-in-out infinite}
+.card-float .ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--lime);color:var(--ink)}
+.card-float .ic svg{width:22px;height:22px}
+.card-float strong{display:block;font-size:1.35rem;color:#fff;line-height:1.1}
+.card-float small{color:rgba(255,255,255,.65);font-size:.82rem}
+.cf1{right:0;top:0}
+.cf2{left:-30px;bottom:20px;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.sparkle{position:absolute;color:var(--lime);animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+
+/* Stats */
+.stats{margin-top:-60px;position:relative;z-index:2}
+.stats-inner{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.stat{padding:34px 30px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat .num{font-size:2.6rem;font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1}
+.stat .num span{color:var(--green)}
+.stat p{color:var(--muted);margin-top:8px;font-size:.95rem}
+
+/* Sections */
+section{padding:110px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.service{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.service:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.service::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--mint);transition:transform .5s;z-index:0}
+.service:hover::after{transform:scale(1.6)}
+.service > *{position:relative;z-index:1}
+.service .ic{width:56px;height:56px;border-radius:16px;background:var(--ink);color:var(--lime);display:grid;place-items:center;margin-bottom:26px}
+.service .ic svg{width:28px;height:28px}
+.service h3{font-size:1.45rem;margin-bottom:12px}
+.service p{color:var(--muted);margin-bottom:20px}
+.service ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.service li{font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink-2)}
+.service.featured{background:var(--ink);color:#fff;border-color:var(--ink)}
+.service.featured h3{color:#fff}
+.service.featured p{color:rgba(255,255,255,.7)}
+.service.featured::after{background:rgba(182,243,107,.12)}
+.service.featured .ic{background:var(--lime);color:var(--ink)}
+.service.featured li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15);color:#fff}
+
+/* Process */
+.process{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:34px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,var(--line) 0 10px,transparent 10px 18px)}
+.step{text-align:center;padding:0 10px;position:relative}
+.step .n{width:68px;height:68px;margin:0 auto 24px;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:1.4rem;color:var(--ink);transition:.3s}
+.step:hover .n{background:var(--lime);border-color:var(--lime);transform:scale(1.08)}
+.step h3{font-size:1.2rem;margin-bottom:10px}
+.step p{color:var(--muted);font-size:.97rem}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+.why-visual{position:relative;aspect-ratio:1/1;border-radius:28px;background:linear-gradient(160deg,var(--ink-2),var(--ink));overflow:hidden;display:grid;place-items:center}
+.why-visual .ring{position:absolute;border:1px solid rgba(182,243,107,.2);border-radius:50%}
+.why-visual .center{text-align:center;color:#fff;position:relative}
+.why-visual .center strong{display:block;font-size:6rem;font-weight:800;line-height:1;background:linear-gradient(180deg,#fff,var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
+.why-visual .center span{font-size:1.1rem;color:rgba(255,255,255,.7)}
+.features{display:grid;gap:18px;margin-top:34px}
+.feature{display:flex;gap:18px;padding:22px;border-radius:16px;background:#fff;border:1px solid var(--line);transition:.25s}
+.feature:hover{border-color:var(--green);transform:translateX(6px)}
+.feature .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--mint);color:var(--green);display:grid;place-items:center}
+.feature .ic svg{width:22px;height:22px}
+.feature h4{font-size:1.05rem;color:var(--ink);margin-bottom:4px}
+.feature p{color:var(--muted);font-size:.95rem}
+
+/* CTA band */
+.cta-band{padding:0 0 110px}
+.cta-box{position:relative;border-radius:28px;padding:64px;background:linear-gradient(120deg,var(--green),#178a55 40%,var(--ink));color:#fff;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.cta-box::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-120px;top:-180px;background:rgba(182,243,107,.18)}
+.cta-box h2{color:#fff;margin:0 0 10px;font-size:clamp(1.8rem,3.4vw,2.6rem);position:relative}
+.cta-box p{color:rgba(255,255,255,.8);position:relative}
+.cta-box .hero-actions{position:relative}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:70px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:1.08rem;color:var(--ink);gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--mint);color:var(--green);display:grid;place-items:center;font-size:1.3rem;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg);background:var(--lime);color:var(--ink)}
+details p{color:var(--muted);margin-top:12px;padding-right:50px}
+
+/* Contact */
+.contact{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:700px;height:700px;left:-300px;top:-200px;background:radial-gradient(circle,rgba(31,157,99,.35),transparent 60%)}
+.contact h2{color:#fff}
+.contact .lead{color:rgba(255,255,255,.7)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:60px;position:relative}
+.contact-items{display:grid;gap:14px;margin-top:36px}
+.c-item{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:.25s}
+a.c-item:hover{background:rgba(255,255,255,.1);border-color:rgba(182,243,107,.4)}
+.c-item .ic{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(182,243,107,.12);color:var(--lime);display:grid;place-items:center}
+.c-item .ic svg{width:20px;height:20px}
+.c-item small{display:block;color:rgba(255,255,255,.55);font-size:.8rem}
+.c-item strong{font-weight:600}
+form{background:#fff;color:var(--text);border-radius:24px;padding:40px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+form h3{font-size:1.5rem;margin-bottom:6px}
+form > p{color:var(--muted);margin-bottom:26px;font-size:.95rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:14px}
+label{display:block;font-size:.85rem;font-weight:600;color:var(--ink-2);margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;padding:13px 15px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--text);transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--green);box-shadow:0 0 0 4px rgba(31,157,99,.12);background:#fff}
+textarea{min-height:110px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{display:none}
+.chips label{margin:0;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);cursor:pointer;font-weight:600;font-size:.85rem;transition:.2s;background:var(--paper)}
+.chips input:checked + label{background:var(--ink);border-color:var(--ink);color:var(--lime)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.82rem;color:var(--muted);margin:8px 0 20px}
+.consent input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--green)}
+.consent a{text-decoration:underline}
+form .btn{width:100%;justify-content:center}
+.form-ok{display:none;text-align:center;padding:40px 0}
+.form-ok .ic{width:70px;height:70px;border-radius:50%;background:var(--lime);display:grid;place-items:center;margin:0 auto 20px;color:var(--ink)}
+.form-ok .ic svg{width:34px;height:34px}
+
+/* Footer */
+footer{background:#071d15;color:rgba(255,255,255,.6);padding:60px 0 30px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08)}
+footer h5{color:#fff;font-size:.95rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--lime)}
+.foot-bottom{display:flex;justify-content:space-between;padding-top:24px;flex-wrap:wrap;gap:12px;font-size:.85rem}
+
+/* Mobile sticky bar */
+.mobile-bar{display:none}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Responsive */
+@media (max-width:980px){
+  .nav-links,.nav-phone{display:none}
+  .menu-btn{display:block}
+  .nav-links.open{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:var(--ink);padding:24px;gap:18px;border-top:1px solid rgba(255,255,255,.08)}
+  .hero{padding:130px 0 110px}
+  .hero-grid,.why-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
+  .hero-visual{height:380px}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .services-grid,.steps{grid-template-columns:1fr}
+  .steps::before{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-box{padding:40px 28px}
+  section{padding:80px 0}
+}
+@media (max-width:640px){
+  .nav .btn{display:none}
+  .hero-visual{display:none}
+  .row{grid-template-columns:1fr}
+  form{padding:28px 22px}
+  .stat{padding:24px 20px}
+  .stat .num{font-size:2rem}
+  body{padding-bottom:74px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .mobile-bar .btn{justify-content:center;padding:13px}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.6 5.6 1.9 8.4 4.2 9.8C17.9 10.9 20 11.5 24 12c-5.6.6-8.4 1.9-9.8 4.2-1.1 1.7-1.7 3.8-2.2 7.8-.6-5.6-1.9-8.4-4.2-9.8C6.1 13.1 4 12.5 0 12c5.6-.6 8.4-1.9 9.8-4.2C10.9 6.1 11.5 4 12 0z"/></symbol>
+  <symbol id="i-crane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4l-3 3M6 4h14l-2 4M14 4v6M12 10h4v3h-4zM2 22h20M10 22v-5h4v5"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15l2 2 4-4"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><rect x="3" y="3" width="18" height="18" rx="3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="ECO Gebäude-Service Startseite">
+      <span class="logo-mark"><svg><use href="#i-leaf"/></svg></span>
+      <span>ECO Gebäude-Service<small>GmbH · Darmstadt</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+4961518003195" class="nav-phone"><svg><use href="#i-phone"/></svg>06151 8003195</a>
+      <a href="#kontakt" class="btn btn-primary">Angebot anfragen</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="grid-bg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><b>+25 Jahre</b> Ihr Reinigungspartner in Darmstadt</span>
+      <h1>Saubere Gebäude.<br><em>Ohne Kompromisse.</em></h1>
+      <p>Baureinigung, Gebäudereinigung und Unterhaltsreinigung für Gewerbe und Privat – mit einem Reinigungskonzept, das genau zu Ihrem Objekt passt.</p>
+      <div class="hero-actions">
+        <a href="#kontakt" class="btn btn-primary">Angebot anfragen <svg><use href="#i-arrow"/></svg></a>
+        <a href="tel:+4961518003195" class="btn btn-ghost"><svg><use href="#i-phone"/></svg> 06151 8003195</a>
+      </div>
+      <div class="hero-checks">
+        <span><svg><use href="#i-check"/></svg>Gewerbe &amp; Privat</span>
+        <span><svg><use href="#i-check"/></svg>Individuelle Konzepte</span>
+        <span><svg><use href="#i-check"/></svg>Nachhaltig gereinigt</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="glass card-main">
+        <div>
+          <h4>Abgeschlossene Projekte</h4>
+          <div class="big">150<span>+</span></div>
+        </div>
+        <!-- Illustrated building -->
+        <svg class="building" viewBox="0 0 300 240" fill="none">
+          <rect x="40" y="40" width="120" height="200" rx="6" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.25)"/>
+          <rect x="170" y="90" width="100" height="150" rx="6" fill="rgba(182,243,107,.14)" stroke="rgba(182,243,107,.45)"/>
+          <g fill="rgba(255,255,255,.35)">
+            <rect x="58" y="60" width="22" height="18" rx="3"/><rect x="89" y="60" width="22" height="18" rx="3"/><rect x="120" y="60" width="22" height="18" rx="3"/>
+            <rect x="58" y="92" width="22" height="18" rx="3"/><rect x="89" y="92" width="22" height="18" rx="3"/><rect x="120" y="92" width="22" height="18" rx="3"/>
+            <rect x="58" y="124" width="22" height="18" rx="3"/><rect x="89" y="124" width="22" height="18" rx="3"/><rect x="120" y="124" width="22" height="18" rx="3"/>
+            <rect x="58" y="156" width="22" height="18" rx="3"/><rect x="89" y="156" width="22" height="18" rx="3"/><rect x="120" y="156" width="22" height="18" rx="3"/>
+          </g>
+          <g fill="rgba(182,243,107,.6)">
+            <rect x="186" y="108" width="28" height="20" rx="3"/><rect x="226" y="108" width="28" height="20" rx="3"/>
+            <rect x="186" y="142" width="28" height="20" rx="3"/><rect x="226" y="142" width="28" height="20" rx="3"/>
+            <rect x="186" y="176" width="28" height="20" rx="3"/><rect x="226" y="176" width="28" height="20" rx="3"/>
+          </g>
+          <rect x="85" y="200" width="30" height="40" rx="3" fill="rgba(255,255,255,.3)"/>
+        </svg>
+      </div>
+      <div class="glass card-float cf1">
+        <div class="ic"><svg><use href="#i-users"/></svg></div>
+        <div><strong>200+</strong><small>zufriedene Kunden</small></div>
+      </div>
+      <div class="glass card-float cf2">
+        <div class="ic"><svg><use href="#i-award"/></svg></div>
+        <div><strong>25+ Jahre</strong><small>Erfahrung</small></div>
+      </div>
+      <svg class="sparkle" style="width:26px;left:10%;top:6%"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle" style="width:16px;right:6%;bottom:22%;animation-delay:-1s"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle" style="width:20px;left:46%;top:-4%;animation-delay:-2s"><use href="#i-sparkle"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stats-inner reveal">
+      <div class="stat"><div class="num"><span data-count="150">0</span>+</div><p>Projekte abgeschlossen</p></div>
+      <div class="stat"><div class="num"><span data-count="200">0</span>+</div><p>Zufriedene Kunden</p></div>
+      <div class="stat"><div class="num"><span data-count="25">0</span>+</div><p>Jahre Erfahrung</p></div>
+      <div class="stat"><div class="num"><span>4</span></div><p>Leistungsbereiche</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="leistungen">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Unsere Leistungen</span>
+        <h2>Alles, was Ihr Gebäude<br>zum Glänzen braucht.</h2>
+      </div>
+      <p class="lead">Von der ersten Grobreinigung auf der Baustelle bis zur regelmäßigen Pflege im laufenden Betrieb: alles aus einer Hand.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service featured reveal">
+        <div class="ic"><svg><use href="#i-crane"/></svg></div>
+        <h3>Baureinigung</h3>
+        <p>Sicherheit und Sauberkeit auf Ihrer Baustelle, von der ersten Grobreinigung bis zur letzten Feinreinigung vor der Übergabe.</p>
+        <ul><li>Grobreinigung</li><li>Zwischenreinigung</li><li>Feinreinigung</li><li>Bauendreinigung</li></ul>
+      </article>
+      <article class="service reveal">
+        <div class="ic"><svg><use href="#i-building"/></svg></div>
+        <h3>Gebäude- &amp; Feinreinigung</h3>
+        <p>Umfassende Gebäudereinigung für gewerbliche und private Kunden. Gründlich, nachhaltig und mit Blick fürs Detail.</p>
+        <ul><li>Büros</li><li>Praxen</li><li>Treppenhäuser</li><li>Wohnanlagen</li></ul>
+      </article>
+      <article class="service reveal">
+        <div class="ic"><svg><use href="#i-calendar"/></svg></div>
+        <h3>Unterhalts- &amp; Grundreinigung</h3>
+        <p>Regelmäßige Reinigung im laufenden Betrieb, ohne Ihre Abläufe zu stören. Dazu gründliche Grundreinigungen nach professioneller Objektplanung.</p>
+        <ul><li>Täglich / wöchentlich</li><li>Nach Reinigungsplan</li><li>Grundreinigung</li></ul>
+      </article>
+      <article class="service reveal">
+        <div class="ic"><svg><use href="#i-puzzle"/></svg></div>
+        <h3>Maßgeschneiderte Lösungen</h3>
+        <p>Individuelle Reinigungskonzepte, die auf Ihre spezifischen Bedürfnisse abgestimmt sind, auch für Sonderaufgaben.</p>
+        <ul><li>Individuelle Planung</li><li>Flexible Intervalle</li><li>Sonderreinigung</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="ablauf">
+  <div class="wrap">
+    <div class="section-head reveal" style="justify-content:center;text-align:center">
+      <div>
+        <span class="eyebrow">So einfach geht's</span>
+        <h2>In 3 Schritten zum sauberen Objekt</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">1</div><h3>Anfrage senden</h3><p>Rufen Sie an oder nutzen Sie das Formular. Ein paar Angaben zu Objekt und Leistung genügen.</p></div>
+      <div class="step reveal"><div class="n">2</div><h3>Konzept &amp; Angebot</h3><p>Wir planen Ihr Objekt und erstellen ein Reinigungskonzept mit transparentem Angebot.</p></div>
+      <div class="step reveal"><div class="n">3</div><h3>Sauberkeit genießen</h3><p>Unser Team reinigt zuverlässig nach Plan. Sie konzentrieren sich auf Ihr Geschäft.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="ueber-uns">
+  <div class="wrap why-grid">
+    <div class="why-visual reveal" aria-hidden="true">
+      <div class="ring" style="width:40%;aspect-ratio:1"></div>
+      <div class="ring" style="width:65%;aspect-ratio:1"></div>
+      <div class="ring" style="width:90%;aspect-ratio:1"></div>
+      <div class="center"><strong>25+</strong><span>Jahre Erfahrung in der Reinigung</span></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Über uns</span>
+      <h2>Ihr Partner für saubere Lösungen.</h2>
+      <p class="lead">Die ECO Gebäude-Service GmbH aus Darmstadt ist seit über 25 Jahren Ihr zuverlässiger Partner für professionelle Reinigung. Unser Team steht für höchste Qualitätsstandards und kundenorientierten Service.</p>
+      <div class="features">
+        <div class="feature"><div class="ic"><svg><use href="#i-award"/></svg></div><div><h4>Erfahrung, die man sieht</h4><p>Über 150 abgeschlossene Projekte, von der Baustelle bis zum Bürogebäude.</p></div></div>
+        <div class="feature"><div class="ic"><svg><use href="#i-target"/></svg></div><div><h4>Konzept statt Standard</h4><p>Jedes Objekt ist anders. Deshalb planen wir die Reinigung individuell.</p></div></div>
+        <div class="feature"><div class="ic"><svg><use href="#i-leaf"/></svg></div><div><h4>Nachhaltig sauber</h4><p>Wir verbinden gründliche Reinigung mit einem verantwortungsvollen Umgang mit Ressourcen.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <div>
+        <h2>Bereit für ein sauberes Ergebnis?</h2>
+        <p>Erzählen Sie uns von Ihrem Objekt. Wir melden uns mit einem passenden Angebot.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="#kontakt" class="btn btn-primary">Angebot anfragen <svg><use href="#i-arrow"/></svg></a>
+        <a href="tel:+4961518003195" class="btn btn-ghost"><svg><use href="#i-phone"/></svg> Jetzt anrufen</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <span class="eyebrow">Häufige Fragen</span>
+      <h2>Gut zu wissen.</h2>
+      <p class="lead">Ihre Frage ist nicht dabei? Rufen Sie uns einfach an unter <a href="tel:+4961518003195" style="color:var(--green);font-weight:700">06151 8003195</a>.</p>
+    </div>
+    <div class="reveal">
+      <details open><summary>Welche Objekte reinigen Sie?</summary><p>Wir arbeiten für gewerbliche und private Kunden: Baustellen und Neubauten, Büro- und Geschäftsgebäude, Praxen, Treppenhäuser und Wohnanlagen.</p></details>
+      <details><summary>Was ist der Unterschied zwischen Unterhalts- und Grundreinigung?</summary><p>Die Unterhaltsreinigung findet regelmäßig statt (z.&nbsp;B. täglich oder wöchentlich) und hält Ihr Objekt dauerhaft sauber. Die Grundreinigung ist eine intensive Tiefenreinigung, etwa einmal im Jahr oder bei Bedarf.</p></details>
+      <details><summary>Was umfasst eine Baureinigung?</summary><p>Je nach Bauphase: die Grobreinigung während der Bauarbeiten, Zwischenreinigungen und die abschließende Feinreinigung, damit das Objekt bezugsfertig übergeben werden kann.</p></details>
+      <details><summary>Wie erhalte ich ein Angebot?</summary><p>Senden Sie uns das Formular unten oder rufen Sie an. Wir besprechen Ihr Objekt und erstellen Ihnen ein individuelles Angebot.</p></details>
+      <details><summary>Kann die Reinigung im laufenden Betrieb stattfinden?</summary><p>Ja. Unsere Unterhaltsreinigung planen wir so, dass Ihr Betrieb ungestört weiterlaufen kann.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--lime)">Kontakt</span>
+      <h2>Lassen Sie uns über Ihr Objekt sprechen.</h2>
+      <p class="lead">Schreiben Sie uns Ihr Anliegen. Wir erstellen Ihnen ein maßgeschneidertes Reinigungskonzept.</p>
+      <div class="contact-items">
+        <a href="tel:+4961518003195" class="c-item"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>Telefon</small><strong>06151 8003195</strong></span></a>
+        <a href="tel:+491721546751" class="c-item"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>Mobil</small><strong>+49 172 1546751</strong></span></a>
+        <a href="mailto:info@ecoservice-gmbh.de" class="c-item"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>E-Mail</small><strong>info@ecoservice-gmbh.de</strong></span></a>
+        <a href="https://www.google.de/maps/search/?api=1&query=Otto-Hesse-Str.+19+64293+Darmstadt" target="_blank" rel="noopener" class="c-item"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><small>Adresse</small><strong>Otto-Hesse-Str. 19/T8, 64293 Darmstadt</strong></span></a>
+      </div>
+    </div>
+
+    <form id="quoteForm" class="reveal" novalidate>
+      <div id="formFields">
+        <h3>Angebot anfragen</h3>
+        <p>Felder mit * sind Pflichtfelder.</p>
+        <div class="field">
+          <label>Welche Leistung interessiert Sie?</label>
+          <div class="chips">
+            <input type="checkbox" id="s1" name="leistung" value="Baureinigung"><label for="s1">Baureinigung</label>
+            <input type="checkbox" id="s2" name="leistung" value="Gebäudereinigung"><label for="s2">Gebäudereinigung</label>
+            <input type="checkbox" id="s3" name="leistung" value="Unterhaltsreinigung"><label for="s3">Unterhaltsreinigung</label>
+            <input type="checkbox" id="s4" name="leistung" value="Grundreinigung"><label for="s4">Grundreinigung</label>
+            <input type="checkbox" id="s5" name="leistung" value="Sonstiges"><label for="s5">Sonstiges</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="name">Name *</label><input id="name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="firma">Firma</label><input id="firma" name="firma" autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="email">E-Mail *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="tel">Telefon</label><input id="tel" name="telefon" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="ort">Ort des Objekts</label><input id="ort" name="ort" placeholder="z. B. Darmstadt"></div>
+          <div class="field"><label for="groesse">Fläche (ca.)</label>
+            <select id="groesse" name="flaeche"><option value="">Bitte wählen</option><option>bis 100 m²</option><option>100–500 m²</option><option>500–2.000 m²</option><option>über 2.000 m²</option><option>Weiß ich nicht</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="msg">Ihre Nachricht *</label><textarea id="msg" name="nachricht" required placeholder="Was soll gereinigt werden, wie oft, ab wann?"></textarea></div>
+        <label class="consent"><input type="checkbox" required id="consent"> <span>Ich bin damit einverstanden, dass meine Daten zur Bearbeitung meiner Anfrage gespeichert und verarbeitet werden. Mehr in der <a href="/datenschutzerklaerung/">Datenschutzerklärung</a>. *</span></label>
+        <button type="submit" class="btn btn-dark">Anfrage senden <svg><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="form-ok" id="formOk">
+        <div class="ic"><svg><use href="#i-check"/></svg></div>
+        <h3>Vielen Dank!</h3>
+        <p style="color:var(--muted);margin-top:8px">Ihre Anfrage ist eingegangen. Wir melden uns schnellstmöglich bei Ihnen.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo" style="margin-bottom:16px"><span class="logo-mark"><svg><use href="#i-leaf"/></svg></span><span>ECO Gebäude-Service<small>GmbH · Darmstadt</small></span></a>
+        <p style="max-width:340px;margin-top:16px">Professionelle Bau- und Gebäudereinigung in Darmstadt. Seit über 25 Jahren.</p>
+      </div>
+      <div>
+        <h5>Leistungen</h5>
+        <ul><li><a href="#leistungen">Baureinigung</a></li><li><a href="#leistungen">Gebäudereinigung</a></li><li><a href="#leistungen">Unterhaltsreinigung</a></li><li><a href="#leistungen">Grundreinigung</a></li></ul>
+      </div>
+      <div>
+        <h5>Kontakt</h5>
+        <ul><li><a href="tel:+4961518003195">06151 8003195</a></li><li><a href="mailto:info@ecoservice-gmbh.de">info@ecoservice-gmbh.de</a></li><li>Otto-Hesse-Str. 19/T8<br>64293 Darmstadt</li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> ECO Gebäude-Service GmbH</span>
+      <span><a href="/impressum/">Impressum</a> · <a href="/datenschutzerklaerung/">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+4961518003195" class="btn btn-dark"><svg><use href="#i-phone"/></svg> Anrufen</a>
+  <a href="#kontakt" class="btn btn-primary">Angebot</a>
+</div>
+
+<script>
+// Header background on scroll
+const header=document.querySelector('header');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>30),{passive:true});
+
+// Mobile menu
+const links=document.getElementById('navLinks');
+document.getElementById('menuBtn').onclick=()=>links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
+
+// Reveal + count-up
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(!e.isIntersecting)return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll('[data-count]').forEach(el=>{
+      const end=+el.dataset.count,t0=performance.now(),d=1400;
+      const tick=t=>{const p=Math.min((t-t0)/d,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};
+      requestAnimationFrame(tick);
+    });
+    io.unobserve(e.target);
+  });
+},{threshold:.15});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+
+// Form: front-end validation only. Needs a backend or form service to actually send.
+document.getElementById('quoteForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target;
+  if(!f.checkValidity()){f.reportValidity();return;}
+  document.getElementById('formFields').style.display='none';
+  document.getElementById('formOk').style.display='block';
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
