@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>ActReady – EU AI Act compliance for every AI use case</title>
+<title>ActReady – EU AI Act readiness check for your AI use cases</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f4fd8'/%3E%3Cpath d='M12 54 L32 10 L52 54' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26 43 L31 48 L40 38.5' fill='none' stroke='%23e0a100' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root{--bg:#eceff3;--surface:#ffffff;--ink:#0d2238;--mute:#4d5d70;--line:#cdd5df;--accent:#1f4fd8;--accent-ink:#ffffff;--warn:#9a5b00;--bad:#b3341f;--ok:#0b7a4f;--band:#0d2238;--lbg:#1f4fd8;--lfg:#fff;--lr:#1f4fd8;
@@ -152,13 +152,50 @@ header{box-shadow:0 1px 2px rgba(16,31,48,.05)}
 .ext{font-size:.8em;margin-left:.35em;opacity:.85}
 footer .wrap{display:flex;gap:8px 20px;flex-wrap:wrap;align-items:baseline}
 footer a{color:inherit}
+.show{margin-top:36px}
+.slides{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 18px 40px -24px rgba(13,34,56,.45)}
+.slides::-webkit-scrollbar{display:none}
+.slide{margin:0;scroll-snap-align:start;min-width:0}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:16/10;background:#0b1624;border-bottom:1px solid var(--line)}
+.slide figcaption{padding:16px 22px 20px;font-size:17px;color:var(--mute)}.slide figcaption b{color:var(--ink);margin-right:6px}
+.ctl{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:16px}
+.arw{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+.arw:disabled{opacity:.35;cursor:default}
+.dots button{width:28px;height:28px;border:0;padding:0;background:none;display:inline-grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--line);transition:background .2s}
+.dots button[aria-current="true"]::before{background:var(--accent)}
+@media (prefers-reduced-motion:reduce){.dots button::before{transition:none}}
 </style>
 </head>
 <body>
 <script>
 (function(){
 var P=[
-['ActReady – EU AI Act compliance for every AI use case','ActReady – EU-KI-Verordnung: Compliance für jeden KI-Anwendungsfall'],
+['ActReady – EU AI Act readiness check for your AI use cases','ActReady – EU-KI-Verordnung: Readiness-Check für Ihre KI-Anwendungsfälle'],
+['See the app','Die Anwendung ansehen'],['The app','Die Anwendung'],
+['A look inside the functional prototype','Ein Blick in den funktionsfähigen Prototyp'],
+['Six screens from the functional prototype, filled with a fictional company and synthetic use cases.','Sechs Ansichten aus dem funktionsfähigen Prototyp, mit einem fiktiven Unternehmen und synthetischen Anwendungsfällen.'],
+['Screenshots of the ActReady functional prototype','Screenshots des funktionsfähigen ActReady-Prototyps'],
+['Previous screenshot','Vorheriger Screenshot'],['Next screenshot','Nächster Screenshot'],
+['Workspace home','Startseite des Arbeitsbereichs'],
+['What needs you: assessments in progress and use cases with open gaps, at a glance.','Was Sie erledigen müssen: laufende Bewertungen und Anwendungsfälle mit offenen Lücken auf einen Blick.'],
+['Workspace home with summary cards, an assessment in progress and a table of use cases that need attention.','Startseite des Arbeitsbereichs mit Übersichtskarten, einer laufenden Bewertung und einer Tabelle der Anwendungsfälle, die Aufmerksamkeit brauchen.'],
+['Describe the use case','Anwendungsfall beschreiben'],
+['Write the use case in plain words: what the system does, whom it affects and which safeguards exist.','Beschreiben Sie den Anwendungsfall in einfachen Worten: was das System tut, wen es betrifft und welche Schutzmaßnahmen es gibt.'],
+['Form for a new use case, filled in with a synthetic shift planning assistant.','Formular für einen neuen Anwendungsfall, ausgefüllt mit einem fiktiven Assistenten für die Schichtplanung.'],
+['Follow-up questions','Rückfragen'],
+['Questions in plain language, step by step. Answers from your company profile are preselected for you to check.','Fragen in einfacher Sprache, Schritt für Schritt. Antworten aus Ihrem Unternehmensprofil sind vorausgewählt, damit Sie sie prüfen.'],
+['Follow-up questions on the scope of the AI Act, one answer preselected from the company profile.','Rückfragen zum Anwendungsbereich der KI-Verordnung, eine Antwort aus dem Unternehmensprofil vorausgewählt.'],
+['Result','Ergebnis'],
+['An indicative risk category, the readiness indicator and a to-do list per obligation, with the legal basis.','Eine vorläufige Risikokategorie, der Readiness-Indikator und eine To-do-Liste pro Pflicht, mit Rechtsgrundlage.'],
+['Saved result for a synthetic CV screening use case: high-risk likely, readiness indicator at 50 percent and a to-do for human oversight.','Gespeichertes Ergebnis für einen fiktiven CV-Screening-Anwendungsfall: wahrscheinlich hohes Risiko, Readiness-Indikator bei 50 Prozent und eine Aufgabe zur menschlichen Aufsicht.'],
+['Use case portfolio','Portfolio der Anwendungsfälle'],
+['Every use case in one place: risk categories and readiness across the portfolio.','Alle Anwendungsfälle an einem Ort: Risikokategorien und Readiness im gesamten Portfolio.'],
+['Use case list with statistics: use cases per risk category and readiness per use case.','Liste der Anwendungsfälle mit Statistik: Anwendungsfälle pro Risikokategorie und Readiness pro Anwendungsfall.'],
+['Filter and export','Filtern und exportieren'],
+['Narrow the portfolio by status, risk category, readiness, owner, lifecycle stage or review state, then export what you see.','Grenzen Sie das Portfolio nach Status, Risikokategorie, Readiness, Verantwortlichen, Lebenszyklusphase oder Prüfstatus ein und exportieren Sie, was Sie sehen.'],
+['Use case list filtered to Gaps open: filter panel, export buttons and three matching use cases with risk category and readiness.','Liste der Anwendungsfälle, gefiltert auf offene Lücken: Filterbereich, Export-Schaltflächen und drei passende Anwendungsfälle mit Risikokategorie und Readiness.'],
+['Screenshots from the functional prototype with synthetic data, in English. Advisory only, not a legal determination.','Screenshots aus dem funktionsfähigen Prototyp mit synthetischen Daten, auf Englisch. Nur zur Orientierung, keine rechtliche Feststellung.'],
 ['Try the demo','Demo ausprobieren'],['Why now','Warum jetzt'],['How it works','Ablauf'],['Your portfolio','Ihr Portfolio'],['Law updates','Rechtsänderungen'],['Privacy','Datenschutz'],['Join the waitlist','Auf die Warteliste'],
 ['Know where every AI use case stands under the EU AI Act','Wissen Sie, wo jeder KI-Anwendungsfall unter der EU-KI-Verordnung steht'],
 ['Describe a use case in plain words. ActReady asks follow-up questions where the answer is vague, shows an indicative risk category and a readiness indicator, and lists the open gaps.','Beschreiben Sie einen Anwendungsfall in einfachen Worten. ActReady stellt Rückfragen, wo die Antwort unklar ist, zeigt eine vorläufige Risikokategorie und einen Readiness-Indikator und listet die offenen Lücken auf.'],
@@ -268,6 +305,7 @@ var w=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT,{a
 while(n=w.nextNode())l.push(n);
 l.forEach(function(n){var m=n.nodeValue.match(/^(\s*)([\s\S]*?)(\s*)$/);n.nodeValue=m[1]+tr(m[2])+m[3]});
 document.querySelectorAll('[aria-label]').forEach(function(e){if(e.id!=='burger')e.setAttribute('aria-label',tr(e.getAttribute('aria-label')))});
+document.querySelectorAll('img[alt]').forEach(function(e){e.setAttribute('alt',tr(e.getAttribute('alt')))});
 var b=document.getElementById('burger');b.setAttribute('aria-label',window.__t(b.getAttribute('aria-expanded')==='true'?'Close menu':'Open menu'));
 document.querySelectorAll('[data-l]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.l===L)});
 if(window.__calc)window.__calc();
@@ -279,7 +317,7 @@ document.addEventListener('DOMContentLoaded',apply);
 <header><div class="wrap"><a class="brand" href="#top" aria-label="ActReady"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="var(--lbg)"/><path d="M12 54 L32 10 L52 54" fill="none" stroke="var(--lfg)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 43 L31 48 L40 38.5" fill="none" stroke="#e0a100" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Act<b>Ready</b></span></a>
 <div class="rt"><div class="lg" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="de" aria-pressed="false">DE</button></div><button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button></div></div></header>
 <nav id="menu" aria-label="Main">
-<a href="/ActReadyDemo/" target="_blank" rel="noopener">Try the demo<span class="vh"> (opens in a new tab)</span></a><a href="#problem">Why now</a><a href="#how">How it works</a><a href="#portfolio">Your portfolio</a><a href="#alerts">Law updates</a><a href="#security">Privacy</a><a href="#trust">Legal review</a><a href="#waitlist">Early access</a>
+<a href="/ActReadyDemo/" target="_blank" rel="noopener">Try the demo<span class="vh"> (opens in a new tab)</span></a><a href="#problem">Why now</a><a href="#how">How it works</a><a href="#app">The app</a><a href="#portfolio">Your portfolio</a><a href="#alerts">Law updates</a><a href="#security">Privacy</a><a href="#trust">Legal review</a><a href="#waitlist">Early access</a>
 </nav>
 <main id="top">
 <section class="hero" id="demo"><div class="wrap grid2">
@@ -352,7 +390,25 @@ document.addEventListener('DOMContentLoaded',apply);
 <li><b>Monitor</b>Re-check the whole portfolio when a new law or amendment passes.</li>
 </ol></div></section>
 
-<section id="portfolio"><div class="wrap">
+<section id="app"><div class="wrap">
+<p class="kick">See the app</p>
+<h2>A look inside the functional prototype</h2>
+<p class="lead">Six screens from the functional prototype, filled with a fictional company and synthetic use cases.</p>
+<div class="show" role="region" aria-roledescription="carousel" aria-label="Screenshots of the ActReady functional prototype">
+<div class="slides" id="slides" tabindex="0">
+<figure class="slide" role="group" aria-roledescription="slide" aria-label="Workspace home"><img src="img/app-1-home.webp" width="1800" height="1125" decoding="async" alt="Workspace home with summary cards, an assessment in progress and a table of use cases that need attention."><figcaption><b>Workspace home</b> <span>What needs you: assessments in progress and use cases with open gaps, at a glance.</span></figcaption></figure>
+<figure class="slide" role="group" aria-roledescription="slide" aria-label="Describe the use case"><img src="img/app-2-describe.webp" width="1800" height="1125" loading="lazy" decoding="async" alt="Form for a new use case, filled in with a synthetic shift planning assistant."><figcaption><b>Describe the use case</b> <span>Write the use case in plain words: what the system does, whom it affects and which safeguards exist.</span></figcaption></figure>
+<figure class="slide" role="group" aria-roledescription="slide" aria-label="Follow-up questions"><img src="img/app-3-questions.webp" width="1800" height="1125" loading="lazy" decoding="async" alt="Follow-up questions on the scope of the AI Act, one answer preselected from the company profile."><figcaption><b>Follow-up questions</b> <span>Questions in plain language, step by step. Answers from your company profile are preselected for you to check.</span></figcaption></figure>
+<figure class="slide" role="group" aria-roledescription="slide" aria-label="Result"><img src="img/app-4-result.webp" width="1800" height="1125" loading="lazy" decoding="async" alt="Saved result for a synthetic CV screening use case: high-risk likely, readiness indicator at 50 percent and a to-do for human oversight."><figcaption><b>Result</b> <span>An indicative risk category, the readiness indicator and a to-do list per obligation, with the legal basis.</span></figcaption></figure>
+<figure class="slide" role="group" aria-roledescription="slide" aria-label="Use case portfolio"><img src="img/app-5-portfolio.webp" width="1800" height="1125" loading="lazy" decoding="async" alt="Use case list with statistics: use cases per risk category and readiness per use case."><figcaption><b>Use case portfolio</b> <span>Every use case in one place: risk categories and readiness across the portfolio.</span></figcaption></figure>
+<figure class="slide" role="group" aria-roledescription="slide" aria-label="Filter and export"><img src="img/app-6-filters.webp" width="1800" height="1125" loading="lazy" decoding="async" alt="Use case list filtered to Gaps open: filter panel, export buttons and three matching use cases with risk category and readiness."><figcaption><b>Filter and export</b> <span>Narrow the portfolio by status, risk category, readiness, owner, lifecycle stage or review state, then export what you see.</span></figcaption></figure>
+</div>
+<div class="ctl"><button type="button" class="arw" id="prev" aria-label="Previous screenshot">‹</button><span class="dots" id="dots"></span><button type="button" class="arw" id="next" aria-label="Next screenshot">›</button></div>
+</div>
+<p class="small" style="margin-top:20px">Screenshots from the functional prototype with synthetic data, in English. Advisory only, not a legal determination.</p>
+</div></section>
+
+<section id="portfolio" style="border-top:1px solid var(--line)"><div class="wrap">
 <p class="kick">Your portfolio</p>
 <h2>A use case portfolio is the foundation of compliance</h2>
 <p class="lead">Without a living portfolio, there is no way to know, or prove, where you stand.</p>
@@ -434,6 +490,22 @@ calc();
 (function(){
 var r=document.getElementById("res"),rb=document.getElementById("recheck");
 rb.addEventListener("click",function(){r.classList.add("done");rb.textContent=__t("Re-checked just now");rb.disabled=true});
+})();
+</script>
+<script>
+(function(){
+var s=document.getElementById("slides");if(!s)return;
+var sl=s.querySelectorAll(".slide"),d=document.getElementById("dots"),pv=document.getElementById("prev"),nx=document.getElementById("next"),t;
+var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function cur(){return Math.round(s.scrollLeft/s.clientWidth)}
+function go(i){i=Math.max(0,Math.min(sl.length-1,i));s.scrollTo({left:i*s.clientWidth,behavior:rm?"auto":"smooth"})}
+sl.forEach(function(x,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label",x.getAttribute("aria-label"));b.addEventListener("click",function(){go(i)});d.appendChild(b)});
+function upd(){var c=cur();d.querySelectorAll("button").forEach(function(b,i){b.setAttribute("aria-current",i===c?"true":"false")});pv.disabled=c===0;nx.disabled=c===sl.length-1}
+pv.addEventListener("click",function(){go(cur()-1)});nx.addEventListener("click",function(){go(cur()+1)});
+s.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();go(cur()+(e.key==="ArrowRight"?1:-1))}});
+s.addEventListener("scroll",function(){clearTimeout(t);t=setTimeout(upd,80)});
+window.addEventListener("resize",function(){clearTimeout(t);t=setTimeout(upd,80)});
+upd();
 })();
 </script>
 </body>
