@@ -35,6 +35,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 section{padding:96px 0}
 .hero{padding-top:calc(68px + 64px)}.hero .grid2{align-items:center}
 .grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.stick{position:sticky;top:100px}
+.try{list-style:none;counter-reset:t;padding:0;margin:28px 0 0}.try li{counter-increment:t;position:relative;padding-left:44px;margin:0 0 18px;font-size:18px;line-height:1.5}.try li::before{content:counter(t);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:15px;display:grid;place-items:center}
 h1{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-.025em;margin:0 0 24px;font-weight:800}
 h2{font-size:clamp(30px,4.4vw,46px);line-height:1.1;letter-spacing:-.02em;margin:0 0 20px;font-weight:800;max-width:24ch}
 h3{font-size:22px;margin:0 0 8px;line-height:1.25}
@@ -276,7 +278,7 @@ var P=[
 ['Early access','Früher Zugang'],['Legal review','Rechtliche Prüfung'],['v1 readiness indicator','Readiness-Indikator v1'],['Indicative risk','Vorläufiges Risiko'],['Indicator','Indikator'],['Open menu','Menü öffnen'],['Close menu','Menü schließen'],['Main','Hauptmenü'],['Language','Sprache'],['Interactive sample assessment','Interaktive Beispielbewertung'],['Sample use case portfolio','Beispiel-Portfolio'],
 ['Human oversight measures (Art. 14)','Maßnahmen zur menschlichen Aufsicht (Art. 14)'],['Technical documentation (Annex IV)','Technische Dokumentation (Anhang IV)'],['Risk management system (Art. 9)','Risikomanagementsystem (Art. 9)'],
 ['No open gaps for this sample use case.','Keine offenen Lücken für diesen Beispielfall.'],['Re-checked just now','Gerade neu geprüft'],
-['Try a sample assessment','Beispielbewertung ausprobieren'],
+['Try a sample assessment','Beispielbewertung ausprobieren'],['Read what the user typed: a single, vague sentence.','Lesen Sie, was eingegeben wurde: ein einziger, vager Satz.'],['Change an answer, for example “Sometimes” to “Always”.','Ändern Sie eine Antwort, zum Beispiel „Manchmal“ zu „Immer“.'],['Watch the readiness indicator and the open gaps update.','Beobachten Sie, wie sich der Readiness-Indikator und die offenen Lücken ändern.'],
 ['Average readiness','Durchschnittliche Readiness'],
 ['Use cases','Anwendungsfälle'],
 ['By risk category','Nach Risikokategorie'],
@@ -348,7 +350,8 @@ document.addEventListener('DOMContentLoaded',apply);
 </div></section>
 
 <section id="sample" style="background:var(--surface);border-block:1px solid var(--line)"><div class="wrap grid2">
-<div><h2>Try a sample assessment</h2><p class="lead">See an assessment with synthetic data: stated facts, open questions, an indicative risk category and a readiness indicator.</p></div>
+<div class="stick"><h2>Try a sample assessment</h2><p class="lead">See an assessment with synthetic data: stated facts, open questions, an indicative risk category and a readiness indicator.</p>
+<ol class="try"><li>Read what the user typed: a single, vague sentence.</li><li>Change an answer, for example “Sometimes” to “Always”.</li><li>Watch the readiness indicator and the open gaps update.</li></ol></div>
 <div class="panel" aria-label="Interactive sample assessment">
 <span class="tbl">What the user typed in</span>
 <div class="tb"><span>We use an AI tool that ranks job applicants.</span><i>Assess</i></div>
@@ -464,9 +467,9 @@ document.addEventListener('DOMContentLoaded',apply);
 <p>Question trees and scoring rules are reviewed by its AI practice. The rule library is updated within [X days] of new bills, with an escalation path to qualified counsel for edge cases.</p></div>
 <div class="panel"><h3>Try the demo</h3><p>See an assessment with synthetic data: stated facts, open questions, an indicative risk category and a readiness indicator.</p><a class="btn" href="/ActReadyDemo/" target="_blank" rel="noopener">Open the demo<span class="ext" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a></div>
 </div></section>
-<section id="waitlist" class="band"><div class="wrap grid2">
-<div><p class="kick">Early access</p><h2>Get early access</h2><p class="lead">Pilots open soon. Until then, try the demo with synthetic data to see how an assessment works.</p></div>
-<div class="panel"><a class="btn" href="/ActReadyDemo/" target="_blank" rel="noopener">Try the demo<span class="ext" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a></div>
+<section id="waitlist" class="band"><div class="wrap">
+<p class="kick">Early access</p><h2>Get early access</h2><p class="lead" style="max-width:640px;margin-bottom:28px">Pilots open soon. Until then, try the demo with synthetic data to see how an assessment works.</p>
+<a class="btn" href="/ActReadyDemo/" target="_blank" rel="noopener">Try the demo<span class="ext" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a>
 </div></section>
 </main>
 <footer><div class="wrap"><span>ActReady is a working name. Figures in brackets are placeholders. Results are advisory, not a legal determination. Not legal advice.</span><a href="impressum.html">Legal notice</a><a href="datenschutz.html">Privacy notice</a></div></footer>
