@@ -67,12 +67,6 @@ legend{font-weight:700;padding:0;margin-bottom:8px;font-size:17px}
 .steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:16px;font-size:16px;color:var(--mute)}
 .steps li::before{content:counter(s);font-weight:800;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:15px;margin-bottom:10px}
 .steps b{display:block;color:var(--ink);font-size:20px;margin-bottom:4px}
-.scroll{overflow-x:auto;margin-top:28px}
-.reg{min-width:640px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
-.reg div{display:grid;grid-template-columns:4fr 2fr 2fr 2fr 3fr;gap:12px;padding:14px 20px;border-top:1px solid var(--line);font-size:17px}
-.reg .h{border-top:0;color:var(--mute);font-size:15px}
-.reg .al{background:color-mix(in oklab,#e0a100 12%,var(--surface));color:var(--ink);border-left:4px solid #e0a100;font-weight:600;display:flex;justify-content:space-between;gap:12px}
-.reg b.w{color:var(--warn)}.reg b.b{color:var(--bad)}.reg b.o{color:var(--ok)}
 .band{background:var(--band);color:#eaf0f7}
 .band h2{color:#fff}
 .band .fines b{color:#9fbaff}
@@ -145,7 +139,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
 .kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:color-mix(in oklab,var(--accent) 10%,transparent);border-radius:99px;padding:4px 12px;margin:0 0 16px}
 .band .kick{color:#cfe0ff;background:rgba(255,255,255,.12)}
 header{box-shadow:0 1px 2px rgba(16,31,48,.05)}
-.panel,.reg,.scr{box-shadow:0 1px 2px rgba(13,34,56,.05)}
+.panel,.scr{box-shadow:0 1px 2px rgba(13,34,56,.05)}
 .btn{transition:filter .12s;box-shadow:0 1px 2px rgba(16,31,48,.12)}
 .btn:hover{filter:brightness(1.07)}
 .btn2{box-shadow:none}.btn2:hover{filter:none;background:var(--surface)}
@@ -157,6 +151,7 @@ footer a{color:inherit}
 .show{margin-top:36px}
 .slides{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 18px 40px -24px rgba(13,34,56,.45)}
 .slides::-webkit-scrollbar{display:none}
+.pfshot{margin:28px 0 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:0 18px 40px -24px rgba(13,34,56,.35)}.pfshot img{display:block;width:100%;height:auto;background:var(--bg)}
 .slide{margin:0;scroll-snap-align:start;min-width:0}
 .slide picture{display:block}.slide img{display:block;width:100%;height:auto;aspect-ratio:16/10;background:var(--bg);border-bottom:1px solid var(--line)}
 .slide figcaption{padding:16px 22px 20px;font-size:17px;color:var(--mute)}.slide figcaption b{color:var(--ink);margin-right:6px}
@@ -231,13 +226,12 @@ var P=[
 ['Risk class follows purpose and context, so it cannot be assessed once for the whole company.','Die Risikoklasse richtet sich nach Zweck und Kontext und lässt sich deshalb nicht einmalig für das ganze Unternehmen bestimmen.'],
 ['Governance needs an inventory','Governance braucht ein Inventar'],
 ['Owners, documentation, oversight and an audit trail attach to each use case. They are the evidence regulators and customers ask for.','Verantwortliche, Dokumentation, Aufsicht und ein Prüfpfad gehören zu jedem Anwendungsfall. Sie sind der Nachweis, den Behörden und Kunden verlangen.'],
-['Regulatory update: an amendment affects 2 use cases','Regulatorisches Update: Eine Änderung betrifft 2 Anwendungsfälle'],['Re-check now','Jetzt neu prüfen'],
-['Use case','Anwendungsfall'],['Role','Rolle'],['Risk','Risiko'],
-['CV screening','CV-Screening'],['Deployer','Betreiber'],['High','Hoch'],['3 gaps open','3 offene Lücken'],
-['Credit scoring','Kreditscoring'],['Provider','Anbieter'],['6 gaps open','6 offene Lücken'],
-['Support chatbot','Support-Chatbot'],['Limited','Begrenzt'],['1 gap: disclosure','1 Lücke: Offenlegung'],
-['Demand forecasting','Absatzprognose'],['Minimal','Minimal'],['No open gaps','Keine offenen Lücken'],
-['Illustrative mock-up with sample data. Each row carries its role, indicative risk category, owner and evidence.','Beispielhafte Darstellung mit Beispieldaten. Jede Zeile enthält Rolle, vorläufige Risikokategorie, Verantwortliche und Nachweise.'],
+['Use case','Anwendungsfall'],['Risk','Risiko'],
+['CV screening','CV-Screening'],
+['Credit scoring','Kreditscoring'],['Provider','Anbieter'],
+['Support chatbot','Support-Chatbot'],
+['No open gaps','Keine offenen Lücken'],
+['Screenshot from the functional prototype with synthetic data, in English. Every use case in the portfolio with its status, indicative risk category and readiness.','Screenshot aus dem funktionsfähigen Prototyp mit synthetischen Daten, auf Englisch. Alle Anwendungsfälle im Portfolio mit Status, vorläufiger Risikokategorie und Readiness.'],['Use case list of a fictional company with all 14 synthetic use cases: owner, status, indicative risk category, readiness, review state, lifecycle stage, value, cost efficiency and dates.','Liste der Anwendungsfälle eines fiktiven Unternehmens mit allen 14 synthetischen Anwendungsfällen: Verantwortliche, Status, vorläufige Risikokategorie, Readiness, Prüfstatus, Lebenszyklusphase, Wert, Kosteneffizienz und Datum.'],
 ['When the law changes, you see what it means for you','Wenn sich das Recht ändert, sehen Sie, was es für Sie bedeutet'],
 ['ActReady watches new bills and amendments, matches them to your portfolio and re-checks only the use cases they affect.','ActReady beobachtet neue Gesetzentwürfe und Änderungen, ordnet sie Ihrem Portfolio zu und prüft nur die betroffenen Anwendungsfälle erneut.'],
 ['Alert','Hinweis'],['Amendment adopted','Änderung verabschiedet'],
@@ -261,21 +255,15 @@ var P=[
 
 
 
-
-
-
 ['Backed by [Law firm name]','Unterstützt von [Name der Kanzlei]'],
 ['Question trees and scoring rules are reviewed by its AI practice. The rule library is updated within [X days] of new bills, with an escalation path to qualified counsel for edge cases.','Fragenbäume und Bewertungsregeln werden von deren KI-Praxis geprüft. Die Regelbibliothek wird innerhalb von [X Tagen] nach neuen Gesetzen aktualisiert, mit Eskalationsweg zu qualifizierten Anwälten für Grenzfälle.'],
-
-
 
 
 ['Get early access','Früher Zugang'],['See an assessment with synthetic data: stated facts, open questions, an indicative risk category and a readiness indicator.','Sehen Sie eine Bewertung mit synthetischen Daten: genannte Fakten, offene Fragen, eine vorläufige Risikokategorie und einen Readiness-Indikator.'],['Open the demo','Demo öffnen'],
 ['Pilots open soon. Until then, try the demo with synthetic data to see how an assessment works.','Die Pilotphase startet bald. Bis dahin können Sie die Demo mit synthetischen Daten ausprobieren und sehen, wie eine Bewertung funktioniert.'],
 ['Company','Unternehmen'],['AI use cases in your company','KI-Anwendungsfälle in Ihrem Unternehmen'],['More than 20','Mehr als 20'],['Not sure yet','Noch unklar'],
-
 ['ActReady is a working name. Figures in brackets are placeholders. Results are advisory, not a legal determination. Not legal advice.','ActReady ist ein Arbeitstitel. Werte in Klammern sind Platzhalter. Ergebnisse dienen der Orientierung und sind keine rechtliche Feststellung. Keine Rechtsberatung.'],
-['Early access','Früher Zugang'],['Legal review','Rechtliche Prüfung'],['v1 readiness indicator','Readiness-Indikator v1'],['Indicative risk','Vorläufiges Risiko'],['Indicator','Indikator'],['Open menu','Menü öffnen'],['Close menu','Menü schließen'],['Main','Hauptmenü'],['Language','Sprache'],['Interactive sample assessment','Interaktive Beispielbewertung'],['Sample use case portfolio','Beispiel-Portfolio'],
+['Early access','Früher Zugang'],['Legal review','Rechtliche Prüfung'],['v1 readiness indicator','Readiness-Indikator v1'],['Open menu','Menü öffnen'],['Close menu','Menü schließen'],['Main','Hauptmenü'],['Language','Sprache'],['Interactive sample assessment','Interaktive Beispielbewertung'],
 ['Human oversight measures (Art. 14)','Maßnahmen zur menschlichen Aufsicht (Art. 14)'],['Technical documentation (Annex IV)','Technische Dokumentation (Anhang IV)'],['Risk management system (Art. 9)','Risikomanagementsystem (Art. 9)'],
 ['No open gaps for this sample use case.','Keine offenen Lücken für diesen Beispielfall.'],['Re-checked just now','Gerade neu geprüft'],
 ['Try a sample assessment','Beispielbewertung ausprobieren'],['Read what the user typed: a single, vague sentence.','Lesen Sie, was eingegeben wurde: ein einziger, vager Satz.'],['Change an answer, for example “Sometimes” to “Always”.','Ändern Sie eine Antwort, zum Beispiel „Manchmal“ zu „Immer“.'],['Watch the readiness indicator and the open gaps update.','Beobachten Sie, wie sich der Readiness-Indikator und die offenen Lücken ändern.'],
@@ -292,7 +280,6 @@ var P=[
 ['(opens in a new tab)','(öffnet in einem neuen Tab)'],
 ['Legal notice','Impressum'],
 ['Privacy notice','Datenschutzerklärung'],
-
 
 
 ];
@@ -419,15 +406,8 @@ document.addEventListener('DOMContentLoaded',apply);
 <div><h3>Classification is per use case</h3><p>Risk class follows purpose and context, so it cannot be assessed once for the whole company.</p></div>
 <div><h3>Governance needs an inventory</h3><p>Owners, documentation, oversight and an audit trail attach to each use case. They are the evidence regulators and customers ask for.</p></div>
 </div>
-<div class="scroll"><div class="reg" role="table" aria-label="Sample use case portfolio">
-<div class="al"><span>Regulatory update: an amendment affects 2 use cases</span><span>Re-check now</span></div>
-<div class="h"><span>Use case</span><span>Role</span><span>Indicative risk</span><span>Indicator</span><span>Status</span></div>
-<div><b>CV screening</b><span>Deployer</span><span>High</span><b class="w">72%</b><span>3 gaps open</span></div>
-<div><b>Credit scoring</b><span>Provider</span><span>High</span><b class="b">58%</b><span>6 gaps open</span></div>
-<div><b>Support chatbot</b><span>Deployer</span><span>Limited</span><b class="w">91%</b><span>1 gap: disclosure</span></div>
-<div><b>Demand forecasting</b><span>Deployer</span><span>Minimal</span><b class="o">100%</b><span>No open gaps</span></div>
-</div></div>
-<p class="small" style="margin-top:12px">Illustrative mock-up with sample data. Each row carries its role, indicative risk category, owner and evidence.</p>
+<figure class="pfshot"><picture><source srcset="img/app-7-portfolio-all-light.webp" media="(prefers-color-scheme: light)"><img src="img/app-7-portfolio-all.webp" width="1800" height="1360" loading="lazy" decoding="async" alt="Use case list of a fictional company with all 14 synthetic use cases: owner, status, indicative risk category, readiness, review state, lifecycle stage, value, cost efficiency and dates."></picture></figure>
+<p class="small" style="margin-top:12px">Screenshot from the functional prototype with synthetic data, in English. Every use case in the portfolio with its status, indicative risk category and readiness.</p>
 </div></section>
 
 <section id="alerts" style="background:var(--surface);border-block:1px solid var(--line)"><div class="wrap">
@@ -441,7 +421,7 @@ document.addEventListener('DOMContentLoaded',apply);
 <div class="scr"><h3><span class="n">2</span>Impact</h3>
 <ul class="imp"><li><b>CV screening</b> (deployer)<br>New logging requirement applies.</li><li><b>Credit scoring</b> (provider)<br>Deadline for documentation changes.</li><li class="small" style="border:0">Support chatbot and demand forecasting: not affected.</li></ul></div>
 <div class="scr"><h3><span class="n">3</span>Re-check</h3>
-<div class="res" id="res"><div class="r"><b>CV screening</b><span>72%</span><span class="af" style="color:var(--bad)">→ 64%</span></div><div class="r"><b>Credit scoring</b><span>58%</span><span class="af">→ 58%</span></div>
+<div class="res" id="res"><div class="r"><b>CV screening</b><span>50%</span><span class="af" style="color:var(--bad)">→ 33%</span></div><div class="r"><b>Credit scoring</b><span>33%</span><span class="af">→ 33%</span></div>
 <p class="nt">1 new gap on CV screening: log retention. It is assigned to the use case owner. Credit scoring gets more time to document.</p></div>
 <button class="btn sm" id="recheck" type="button">Re-check affected use cases</button></div>
 </div>
